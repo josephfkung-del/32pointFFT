@@ -1,0 +1,10 @@
+vivado/
+.Xil/
+*.jou
+*.log
+*.str
+sim/obj_dir/
+sim/*.vvp
+sim/*.ppm
+sim/*.png
+__pycache__/
